@@ -6,7 +6,7 @@
         <title>Invitación de Graduación · Darlyn Torres Lamas · Promoción CELANS 2026</title>
         <meta
             name="description"
-            content="Solemne Acto de Graduación · Darlyn Torres Lamas · Promoción «CELANS» 2026 · 6to «A» · U.E. Mariano Eliodoro Saucedo Sevilla · Viernes 11 de diciembre de 2026, 2:00 p.m."
+            content="Acto y Fiesta de Graduación · Darlyn Torres Lamas · Promoción «CELANS» 2026 · 6to «A» · U.E. Mariano Eliodoro Saucedo Sevilla · Viernes 11 de diciembre de 2026 · Acto 2:00 p.m. · Fiesta 20:30 hrs."
         />
         <meta name="theme-color" content="#0B162C" />
 
@@ -18,7 +18,7 @@
         <meta property="og:title" content="Mi Graduación · Darlyn Torres Lamas · Promo CELANS 2026" />
         <meta
             property="og:description"
-            content="🎓 U.E. Mariano Eliodoro Saucedo Sevilla · 6to «A» · Viernes 11 de diciembre de 2026 · 2:00 p.m. · Comarapa."
+            content="🎓 U.E. Mariano Eliodoro Saucedo Sevilla · 6to «A» · Viernes 11 de diciembre · Acto 2:00 p.m. · Fiesta 20:30 hrs. (mismo colegio)."
         />
         <meta property="og:image" content="https://tapiacode.github.io/sevilla-dar/img/compartir.jpg" />
         <meta property="og:image:type" content="image/jpeg" />
@@ -30,7 +30,7 @@
         <meta name="twitter:title" content="Mi Graduación · Darlyn Torres Lamas · Promo CELANS 2026" />
         <meta
             name="twitter:description"
-            content="🎓 U.E. Mariano Eliodoro Saucedo Sevilla · 6to «A» · Viernes 11 de diciembre de 2026 · 2:00 p.m."
+            content="🎓 U.E. Mariano Eliodoro Saucedo Sevilla · 6to «A» · Viernes 11 de diciembre · Acto 2:00 p.m. · Fiesta 20:30 hrs."
         />
         <meta name="twitter:image" content="https://tapiacode.github.io/sevilla-dar/img/compartir.jpg" />
 
@@ -203,9 +203,9 @@
 
             @media (max-width: 420px) {
                 .pill-nav a {
-                    font-size: 0.64rem;
-                    padding: 6px 9px;
-                    letter-spacing: 0.05em;
+                    font-size: 0.6rem;
+                    padding: 6px 8px;
+                    letter-spacing: 0.04em;
                 }
             }
 
@@ -989,6 +989,17 @@
                 color: var(--velvet);
             }
 
+            .btn.ghost-light {
+                border-color: rgba(230, 202, 130, 0.55);
+                color: var(--gold-p);
+            }
+
+            .btn.ghost-light:hover {
+                background: var(--gold-p);
+                border-color: var(--gold-p);
+                color: var(--velvet);
+            }
+
             .btn svg {
                 width: 17px;
                 height: 17px;
@@ -1003,6 +1014,65 @@
                 color: var(--mute);
                 margin-top: 20px;
                 font-size: 1.05rem;
+            }
+
+            /* ===== FIESTA DE GRADUACION ===== */
+            .party {
+                background:
+                    radial-gradient(ellipse 75% 55% at 50% 0%, rgba(230, 202, 130, 0.16), transparent 62%),
+                    linear-gradient(160deg, var(--royal) 0%, var(--sapphire) 55%, var(--velvet) 100%);
+                color: #fff;
+                border-radius: 28px;
+                padding: 42px 24px;
+                text-align: center;
+                position: relative;
+                overflow: hidden;
+                box-shadow: 0 30px 55px -26px rgba(7, 14, 29, 0.85);
+                border: 1px solid rgba(230, 202, 130, 0.36);
+            }
+
+            .party::before {
+                content: '';
+                position: absolute;
+                inset: 10px;
+                border: 1px solid rgba(230, 202, 130, 0.28);
+                border-radius: 20px;
+                pointer-events: none;
+            }
+
+            .party .kicker {
+                color: var(--gold-l);
+            }
+
+            .party .title {
+                color: var(--gold-p);
+            }
+
+            .party .lead {
+                color: rgba(249, 236, 199, 0.84);
+            }
+
+            .party .facts .fact {
+                background: rgba(255, 255, 255, 0.07);
+                border-color: rgba(230, 202, 130, 0.28);
+            }
+
+            .party .fact small {
+                color: rgba(230, 202, 130, 0.78);
+            }
+
+            .party .fact b {
+                color: #fff;
+            }
+
+            .party .note {
+                color: rgba(249, 236, 199, 0.78);
+            }
+
+            @media (min-width: 720px) {
+                .party {
+                    padding: 48px 44px;
+                }
             }
 
             /* ===== DARK SAPPHIRE RECUERDOS SHOWCASE ===== */
@@ -1642,6 +1712,7 @@
         <!-- FLOATING PILL NAV -->
         <nav class="pill-nav" id="pill-nav" aria-label="Navegación rápida">
             <a href="#acto">Acto</a>
+            <a href="#fiesta">Fiesta</a>
             <a href="#recuerdos">Recuerdos</a>
             <a href="#plantel">Plantel</a>
             <a href="#estudiantes">6° "A"</a>
@@ -1798,6 +1869,79 @@
                     </div>
 
                     <p class="note">Agradecemos su gentil presencia · Comarapa, diciembre 2026.</p>
+                </div>
+            </section>
+
+            <!-- FIESTA DE GRADUACION -->
+            <section class="wrap" id="fiesta">
+                <div class="party rv">
+                    <div class="orn" style="color: var(--gold-l)">✦</div>
+                    <p class="kicker">Después del acto…</p>
+                    <h2 class="title">Fiesta de Graduación</h2>
+                    <p class="lead">
+                        Cerramos este gran día como se merece: con música, baile y mucha alegría junto a la Promoción «CELANS» 2026. ¡Te esperamos!
+                    </p>
+
+                    <div class="facts">
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M3 10h18M8 3v4M16 3v4" />
+                            </svg>
+                            <small>Fecha</small>
+                            <b>Viernes 11 de Dic</b>
+                        </div>
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 2" />
+                            </svg>
+                            <small>Hora</small>
+                            <b>20:30 hrs.</b>
+                        </div>
+                        <div class="fact">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5" />
+                            </svg>
+                            <small>Lugar</small>
+                            <b>Mismo colegio</b>
+                        </div>
+                    </div>
+
+                    <div class="btns">
+                        <a
+                            class="btn gold"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fiesta%20de%20Graduaci%C3%B3n%20%C2%B7%20Darlyn%20Torres%20Lamas%20%C2%B7%20Promo%20CELANS%202026&dates=20261211T203000/20261212T040000&ctz=America/La_Paz&location=Unidad%20Educativa%20Mariano%20Eliodoro%20Saucedo%20Sevilla%2C%20Comarapa&details=Fiesta%20de%20Graduaci%C3%B3n%20%C2%B7%20Promoci%C3%B3n%20CELANS%202026%20%C2%B7%20En%20el%20mismo%20colegio"
+                        >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M3 10h18M8 3v4M16 3v4" />
+                            </svg>
+                            Google Calendar
+                        </a>
+                        <button type="button" class="btn ghost-light" id="ics-party-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+                            </svg>
+                            Guardar fiesta (.ics)
+                        </button>
+                        <a
+                            class="btn ghost-light"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href="https://www.google.com/maps/search/?api=1&query=Unidad%20Educativa%20Mariano%20Eliodoro%20Saucedo%20Sevilla%20Comarapa%20Bolivia"
+                        >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z" />
+                                <circle cx="12" cy="10" r="2.5" />
+                            </svg>
+                            Cómo llegar
+                        </a>
+                    </div>
+
+                    <p class="note">En el mismo establecimiento · U.E. Mariano Eliodoro Saucedo Sevilla.</p>
                 </div>
             </section>
 
@@ -2428,18 +2572,18 @@
                 });
 
                 /* ===== DOWNLOAD .ICS CALENDAR FILE ===== */
-                document.getElementById('ics-btn').addEventListener('click', () => {
+                function downloadIcs(filename, cfg) {
                     const ics = [
                         'BEGIN:VCALENDAR',
                         'VERSION:2.0',
                         'PRODID:-//Promocion CELANS 2026//Graduacion Darlyn//ES',
                         'BEGIN:VEVENT',
-                        'UID:graduacion-darlyn-20261211@sevilla-dar',
+                        `UID:${cfg.uid}`,
                         'DTSTAMP:20261204T200000Z',
-                        'DTSTART:20261211T180000Z',
-                        'DTEND:20261211T210000Z',
-                        'SUMMARY:Graduación de Darlyn Torres Lamas · Promoción CELANS 2026',
-                        'DESCRIPTION:Solemne Acto de Graduación · 6to "A" · Unidad Educativa Mariano Eliodoro Saucedo Sevilla.',
+                        `DTSTART:${cfg.start}`,
+                        `DTEND:${cfg.end}`,
+                        `SUMMARY:${cfg.summary}`,
+                        `DESCRIPTION:${cfg.description}`,
                         'LOCATION:U.E. Mariano Eliodoro Saucedo Sevilla\\, Comarapa\\, Santa Cruz\\, Bolivia',
                         'END:VEVENT',
                         'END:VCALENDAR',
@@ -2448,11 +2592,31 @@
                     const url = URL.createObjectURL(blob);
                     const a = document.createElement('a');
                     a.href = url;
-                    a.download = 'Graduacion-Darlyn-Torres-Lamas.ics';
+                    a.download = filename;
                     document.body.appendChild(a);
                     a.click();
                     a.remove();
                     setTimeout(() => URL.revokeObjectURL(url), 1000);
+                }
+
+                document.getElementById('ics-btn').addEventListener('click', () => {
+                    downloadIcs('Graduacion-Darlyn-Torres-Lamas.ics', {
+                        uid: 'graduacion-darlyn-20261211@sevilla-dar',
+                        start: '20261211T180000Z',
+                        end: '20261211T210000Z',
+                        summary: 'Graduación de Darlyn Torres Lamas · Promoción CELANS 2026',
+                        description: 'Solemne Acto de Graduación · 6to "A" · Unidad Educativa Mariano Eliodoro Saucedo Sevilla.',
+                    });
+                });
+
+                document.getElementById('ics-party-btn').addEventListener('click', () => {
+                    downloadIcs('Fiesta-Graduacion-Darlyn-Torres-Lamas.ics', {
+                        uid: 'fiesta-graduacion-darlyn-20261211@sevilla-dar',
+                        start: '20261212T003000Z',
+                        end: '20261212T080000Z',
+                        summary: 'Fiesta de Graduación · Darlyn Torres Lamas · Promoción CELANS 2026',
+                        description: 'Fiesta de Graduación · 20:30 hrs. · En el mismo establecimiento (U.E. Mariano Eliodoro Saucedo Sevilla).',
+                    });
                 });
 
                 /* ===== SHARE BUTTON ===== */
@@ -2460,7 +2624,7 @@
                 document.getElementById('share-btn').addEventListener('click', async () => {
                     const shareData = {
                         title: 'Invitación de Graduación · Darlyn Torres Lamas',
-                        text: '🎓 Te invito a mi Acto de Graduación · Promoción «CELANS» 2026 · U.E. Mariano Eliodoro Saucedo Sevilla · Viernes 11 de diciembre, 2:00 p.m.',
+                        text: '🎓 Te invito a mi Graduación · Promoción «CELANS» 2026 · U.E. Mariano Eliodoro Saucedo Sevilla · Viernes 11 de diciembre · Acto 2:00 p.m. · Fiesta 20:30 hrs. (mismo colegio).',
                         url: window.location.href,
                     };
                     if (navigator.share) {
