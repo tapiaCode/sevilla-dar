@@ -1848,12 +1848,6 @@
                             </svg>
                             Google Calendar
                         </a>
-                        <button type="button" class="btn" id="ics-btn">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
-                            </svg>
-                            Guardar (.ics)
-                        </button>
                         <a
                             class="btn gold"
                             target="_blank"
@@ -1921,12 +1915,6 @@
                             </svg>
                             Google Calendar
                         </a>
-                        <button type="button" class="btn ghost-light" id="ics-party-btn">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
-                            </svg>
-                            Guardar fiesta (.ics)
-                        </button>
                         <a
                             class="btn ghost-light"
                             target="_blank"
@@ -2569,54 +2557,6 @@
                         e.preventDefault();
                         triggerHostConfetti();
                     }
-                });
-
-                /* ===== DOWNLOAD .ICS CALENDAR FILE ===== */
-                function downloadIcs(filename, cfg) {
-                    const ics = [
-                        'BEGIN:VCALENDAR',
-                        'VERSION:2.0',
-                        'PRODID:-//Promocion CELANS 2026//Graduacion Darlyn//ES',
-                        'BEGIN:VEVENT',
-                        `UID:${cfg.uid}`,
-                        'DTSTAMP:20261204T200000Z',
-                        `DTSTART:${cfg.start}`,
-                        `DTEND:${cfg.end}`,
-                        `SUMMARY:${cfg.summary}`,
-                        `DESCRIPTION:${cfg.description}`,
-                        'LOCATION:U.E. Mariano Eliodoro Saucedo Sevilla\\, Comarapa\\, Santa Cruz\\, Bolivia',
-                        'END:VEVENT',
-                        'END:VCALENDAR',
-                    ].join('\r\n');
-                    const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-                    const url = URL.createObjectURL(blob);
-                    const a = document.createElement('a');
-                    a.href = url;
-                    a.download = filename;
-                    document.body.appendChild(a);
-                    a.click();
-                    a.remove();
-                    setTimeout(() => URL.revokeObjectURL(url), 1000);
-                }
-
-                document.getElementById('ics-btn').addEventListener('click', () => {
-                    downloadIcs('Graduacion-Darlyn-Torres-Lamas.ics', {
-                        uid: 'graduacion-darlyn-20261211@sevilla-dar',
-                        start: '20261211T180000Z',
-                        end: '20261211T210000Z',
-                        summary: 'Graduación de Darlyn Torres Lamas · Promoción CELANS 2026',
-                        description: 'Solemne Acto de Graduación · 6to "A" · Unidad Educativa Mariano Eliodoro Saucedo Sevilla.',
-                    });
-                });
-
-                document.getElementById('ics-party-btn').addEventListener('click', () => {
-                    downloadIcs('Fiesta-Graduacion-Darlyn-Torres-Lamas.ics', {
-                        uid: 'fiesta-graduacion-darlyn-20261211@sevilla-dar',
-                        start: '20261212T003000Z',
-                        end: '20261212T080000Z',
-                        summary: 'Fiesta de Graduación · Darlyn Torres Lamas · Promoción CELANS 2026',
-                        description: 'Fiesta de Graduación · 20:30 hrs. · En el mismo establecimiento (U.E. Mariano Eliodoro Saucedo Sevilla).',
-                    });
                 });
 
                 /* ===== SHARE BUTTON ===== */
